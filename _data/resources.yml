@@ -1,0 +1,14 @@
+- title: FreeBSD
+  links:
+    - { name: freebsd.org, url: "https://www.freebsd.org/" }
+    - { name: Handbook, url: "https://docs.freebsd.org/en/books/handbook/" }
+    - { name: Forums, url: "https://forums.freebsd.org/" }
+    - { name: Wiki, url: "https://wiki.freebsd.org/" }
+- title: BSD
+  links:
+    - { name: OpenBSD, url: "https://www.openbsd.org/" }
+    - { name: NetBSD, url: "https://www.netbsd.org/" }
+    - { name: DragonFly BSD, url: "https://www.dragonflybsd.org/" }
+- title: Media
+  links:
+    - { name: BSD Now, url: "https://www.bsdnow.tv/" }

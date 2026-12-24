@@ -1,0 +1,12 @@
+- es: { title: ZFS nativo, text: "Sistema de archivos y gestor de volúmenes en uno, integrado en FreeBSD." }
+  en: { title: Native ZFS, text: "Filesystem and volume manager in one, integrated into FreeBSD." }
+- es: { title: Jails, text: "Aislamiento liviano para servicios, cada uno con su filesystem y su red." }
+  en: { title: Jails, text: "Lightweight isolation for services, each with its own filesystem and network." }
+- es: { title: Virtualización, text: "bhyve, el hipervisor de FreeBSD, con virtio y PCI passthrough." }
+  en: { title: Virtualization, text: "bhyve, the FreeBSD hypervisor, with virtio and PCI passthrough." }
+- es: { title: Redes, text: "Rendimiento y estabilidad de red para cargas exigentes." }
+  en: { title: Networking, text: "Network performance and stability for demanding workloads." }
+- es: { title: Seguridad, text: "OpenBSD pone el foco en código auditado y valores seguros por defecto." }
+  en: { title: Security, text: "OpenBSD focuses on audited code and secure defaults." }
+- es: { title: Documentación, text: "Handbook y páginas de manual completas y cuidadas." }
+  en: { title: Documentation, text: "A thorough, well-maintained Handbook and manual pages." }

@@ -1,0 +1,57 @@
+{% assign t = site.data.i18n[page.lang] %}
+<section class="hero">
+  <div class="wrap">
+    <h1>{{ t.tagline }}</h1>
+    <p>{{ t.intro }}</p>
+    <a class="button" href="#join">{{ t.cta }}</a>
+  </div>
+</section>
+
+<section id="why" class="wrap">
+  <h2>{{ t.why_title }}</h2>
+  <div class="grid three">
+    {% for feature in site.data.features %}
+    {% assign f = feature[page.lang] %}
+    <article class="card"><h3>{{ f.title }}</h3><p>{{ f.text }}</p></article>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="news" class="wrap">
+  <div class="grid two">
+    <article class="card tinted">
+      <h2>{{ t.news_title }}</h2>
+      {% assign posts = site.posts | where: "lang", page.lang %}
+      {% for post in posts limit: 5 %}
+      <p><time>{{ post.date | date: "%Y-%m-%d" }}</time><br><a href="{{ post.url | relative_url }}">{{ post.title }}</a></p>
+      {% endfor %}
+    </article>
+    <article class="card tinted">
+      <h2>{{ t.events_title }}</h2>
+      {% for event in site.data.events %}
+      <p><time>{{ event.date }}</time><br>{{ event.name }} ({{ event.place }})</p>
+      {% endfor %}
+    </article>
+  </div>
+</section>
+
+<section id="join" class="wrap">
+  <h2>{{ t.join_title }}</h2>
+  <p>{{ t.join_text }}</p>
+  <p>{{ t.organizer }}: <a href="{{ site.author_url }}">{{ site.author }}</a></p>
+  <ul>
+    <li>{% if site.telegram_url != "" %}<a href="{{ site.telegram_url }}">{{ t.telegram }}</a>{% else %}{{ t.telegram }}: {{ t.soon }}{% endif %}</li>
+    <li>{% if site.contact_email != "" %}<a href="mailto:{{ site.contact_email }}">{{ t.email }}</a>{% else %}Email: {{ t.soon }}{% endif %}</li>
+  </ul>
+</section>
+
+<section id="resources" class="wrap">
+  <h2>{{ t.resources_title }}</h2>
+  <div class="grid three">
+    {% for group in site.data.resources %}
+    <div><h3>{{ group.title }}</h3>
+      <ul>{% for link in group.links %}<li><a href="{{ link.url }}">{{ link.name }}</a></li>{% endfor %}</ul>
+    </div>
+    {% endfor %}
+  </div>
+</section>

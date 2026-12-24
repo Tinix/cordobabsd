@@ -1,0 +1,42 @@
+es:
+  home: /
+  switch_label: English
+  switch_url: /en/
+  nav: { why: Por qué BSD, news: Novedades, join: Sumate, resources: Recursos, contact: Contacto }
+  organizer: Organizador
+  tagline: BSD en Córdoba
+  intro: Grupo de usuarios de FreeBSD y la familia BSD en Córdoba, Argentina. Compartimos lo que sabemos y ayudamos a quien recién empieza.
+  cta: Sumate al grupo
+  why_title: ¿Por qué BSD?
+  news_title: Novedades
+  events_title: Próximos eventos BSD
+  join_title: Sumate
+  join_text: El grupo es abierto. No hace falta experiencia previa.
+  telegram: Grupo de Telegram
+  email: Escribinos
+  soon: próximamente
+  resources_title: Recursos
+  made_with: Hecho con
+  made_by: por la comunidad BSD Córdoba
+  disclaimer: Grupo comunitario independiente, sin afiliación con The FreeBSD Foundation ni con los proyectos BSD. FreeBSD es marca registrada de The FreeBSD Foundation.
+en:
+  home: /en/
+  switch_label: Español
+  switch_url: /
+  nav: { why: Why BSD, news: News, join: Join, resources: Resources, contact: Contact }
+  organizer: Organizer
+  tagline: BSD in Córdoba
+  intro: A user group for FreeBSD and the BSD family in Córdoba, Argentina. We share what we know and help newcomers get started.
+  cta: Join the group
+  why_title: Why BSD?
+  news_title: News
+  events_title: Upcoming BSD events
+  join_title: Join us
+  join_text: The group is open to everyone. No previous experience needed.
+  telegram: Telegram group
+  email: Email us
+  soon: coming soon
+  resources_title: Resources
+  made_with: Made with
+  made_by: by the BSD Córdoba community
+  disclaimer: Independent community group, not affiliated with The FreeBSD Foundation or the BSD projects. FreeBSD is a registered trademark of The FreeBSD Foundation.

@@ -1,0 +1,22 @@
+title: BSD Córdoba
+description: Grupo de usuarios BSD de Córdoba, Argentina
+url: "https://tinix.github.io"
+author: Daniel Tinivella
+author_url: "https://danieltinivella.dev"
+baseurl: "/bsdcordoba"
+
+# Fill these in. While empty, the site shows "coming soon".
+# Official FreeBSD logo, for the local draft only.
+# It is a trademark: get permission or empty this line before publishing.
+logo_url: ""
+
+telegram_url: ""
+contact_email: ""
+
+permalink: /news/:year/:month/:day/:title/
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
