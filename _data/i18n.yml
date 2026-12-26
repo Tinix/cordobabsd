@@ -1,42 +1,74 @@
 es:
   home: /
-  switch_label: English
-  switch_url: /en/
-  nav: { why: Por qué BSD, news: Novedades, join: Sumate, resources: Recursos, contact: Contacto }
-  organizer: Organizador
+  nav: { about: Acerca, download: Obtener FreeBSD, docs: Documentación, community: Comunidad, support: Soporte }
+  organizer: Organiza
+  theme: Cambiar entre día y noche
+  headline: Grupo de usuarios BSD de Córdoba, Argentina
+  independent: "Comunidad local independiente. Sitio oficial del proyecto FreeBSD:"
+  skip: Ir al contenido
+  menu: Menú
+  more: más
+  other: otras
+  announcement: anuncio
+  errata_title: Avisos de errata
+  errata_link: Ver avisos de errata
   tagline: BSD en Córdoba
   intro: Grupo de usuarios de FreeBSD y la familia BSD en Córdoba, Argentina. Compartimos lo que sabemos y ayudamos a quien recién empieza.
   cta: Sumate al grupo
   why_title: ¿Por qué BSD?
   news_title: Novedades
-  events_title: Próximos eventos BSD
+  events_title: Próximos eventos
   join_title: Sumate
   join_text: El grupo es abierto. No hace falta experiencia previa.
   telegram: Grupo de Telegram
+  slack: Canal de Slack
   email: Escribinos
   soon: próximamente
-  resources_title: Recursos
   made_with: Hecho con
-  made_by: por la comunidad BSD Córdoba
-  disclaimer: Grupo comunitario independiente, sin afiliación con The FreeBSD Foundation ni con los proyectos BSD. FreeBSD es marca registrada de The FreeBSD Foundation.
+  made_by: por la comunidad Córdoba BSD
+  disclaimer: FreeBSD® es marca registrada de The FreeBSD Foundation. Este es un sitio independiente de una comunidad local, sin afiliación con la Foundation ni con los proyectos BSD.
+  download_title: Descargar FreeBSD
+  release_notes: notas
+  all_news: Todas las novedades de FreeBSD
+  advisories_title: Avisos de seguridad
+  advisories_text: Antes de actualizar o exponer un servidor, revisá los avisos publicados por el proyecto.
+  advisories_link: Ver avisos de seguridad
+  project_links: Proyecto FreeBSD
+  other_bsd: Otros BSD
 en:
   home: /en/
-  switch_label: Español
-  switch_url: /
-  nav: { why: Why BSD, news: News, join: Join, resources: Resources, contact: Contact }
-  organizer: Organizer
+  nav: { about: About, download: Get FreeBSD, docs: Documentation, community: Community, support: Support }
+  organizer: Organized by
+  theme: Toggle day and night
+  headline: BSD user group of Córdoba, Argentina
+  independent: "Independent local community. Official FreeBSD Project site:"
+  skip: Skip to content
+  menu: Menu
+  more: more
+  other: other
+  announcement: announcement
+  errata_title: Errata notices
+  errata_link: Read errata notices
   tagline: BSD in Córdoba
   intro: A user group for FreeBSD and the BSD family in Córdoba, Argentina. We share what we know and help newcomers get started.
   cta: Join the group
   why_title: Why BSD?
   news_title: News
-  events_title: Upcoming BSD events
+  events_title: Upcoming events
   join_title: Join us
   join_text: The group is open to everyone. No previous experience needed.
   telegram: Telegram group
+  slack: Slack channel
   email: Email us
   soon: coming soon
-  resources_title: Resources
   made_with: Made with
-  made_by: by the BSD Córdoba community
-  disclaimer: Independent community group, not affiliated with The FreeBSD Foundation or the BSD projects. FreeBSD is a registered trademark of The FreeBSD Foundation.
+  made_by: by the Córdoba BSD community
+  disclaimer: FreeBSD® is a registered trademark of The FreeBSD Foundation. This is an independent local community site, not affiliated with the Foundation or the BSD projects.
+  download_title: Download FreeBSD
+  release_notes: notes
+  all_news: All FreeBSD news
+  advisories_title: Security advisories
+  advisories_text: Before you upgrade or expose a server, check the advisories published by the project.
+  advisories_link: Read security advisories
+  project_links: FreeBSD Project
+  other_bsd: Other BSDs

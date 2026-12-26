@@ -1,0 +1,10 @@
+<svg class="icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+{% case include.name %}
+{% when "zfs" %}<ellipse cx="32" cy="14" rx="20" ry="7"/><path d="M12 14v12c0 4 9 7 20 7s20-3 20-7V14M12 26v12c0 4 9 7 20 7s20-3 20-7V26M12 38v12c0 4 9 7 20 7s20-3 20-7V38"/>
+{% when "virtualization" %}<rect x="6" y="8" width="52" height="38" rx="4"/><path d="M24 56h16M32 46v10"/><rect x="14" y="16" width="15" height="22" rx="2"/><rect x="35" y="16" width="15" height="22" rx="2"/>
+{% when "jails" %}<rect x="8" y="8" width="48" height="48" rx="4"/><path d="M20 8v48M32 8v14M32 42v14M44 8v48"/><circle cx="32" cy="30" r="4"/><path d="M32 34v8"/>
+{% when "network" %}<rect x="24" y="6" width="16" height="12" rx="2"/><rect x="4" y="46" width="16" height="12" rx="2"/><rect x="24" y="46" width="16" height="12" rx="2"/><rect x="44" y="46" width="16" height="12" rx="2"/><path d="M32 18v28M12 46V32h40v14"/>
+{% when "docs" %}<path d="M14 6h26l12 12v40H14z"/><path d="M40 6v12h12M22 28h22M22 37h22M22 46h14"/>
+{% when "community" %}<circle cx="32" cy="20" r="8"/><circle cx="12" cy="28" r="6"/><circle cx="52" cy="28" r="6"/><path d="M16 56c0-12 7-20 16-20s16 8 16 20M3 50c0-7 4-11 10-11M61 50c0-7-4-11-10-11"/>
+{% endcase %}
+</svg>
