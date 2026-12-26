@@ -10,7 +10,7 @@ baseurl: ""
 logo_url: ""
 
 telegram_url: "https://t.me/cordobabsd"
-slack_url: ""
+slack_url: "https://cordobabsd.slack.com"
 contact_email: "dtinivella@gmail.com"
 
 permalink: /news/:year/:month/:day/:title/
