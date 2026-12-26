@@ -1,57 +1,67 @@
 {% assign t = site.data.i18n[page.lang] %}
-<section class="hero">
-  <div class="wrap">
-    <h1>{{ t.tagline }}</h1>
-    <p>{{ t.intro }}</p>
-    <a class="button" href="#join">{{ t.cta }}</a>
+{% assign bsd = site.data.freebsd %}
+<section class="inner hero">
+  <div class="hero-logo">
+    <img src="{{ '/assets/img/logo-text.png' | relative_url }}" alt="" width="200" height="150">
+    <span>Córdoba BSD</span>
+  </div>
+  <h1>{{ t.headline }}</h1>
+  <p class="independent">{{ t.independent }} <a href="https://www.freebsd.org/">freebsd.org</a></p>
+  <div id="download" class="download">
+    <h2>{{ t.download_title }} {{ bsd.version }}</h2>
+    <p>
+      <a class="pill" href="https://download.freebsd.org/releases/amd64/amd64/ISO-IMAGES/{{ bsd.version }}/">amd64</a>
+      <a class="pill" href="https://download.freebsd.org/releases/arm64/aarch64/ISO-IMAGES/{{ bsd.version }}/">aarch64</a>
+      <a class="pill" href="{{ bsd.download_url }}">{{ t.other }}</a>
+    </p>
+    <p><a href="{{ bsd.announce_url }}">{{ t.announcement }}</a>, <a href="{{ bsd.notes_url }}">{{ t.release_notes }}</a></p>
   </div>
 </section>
 
-<section id="why" class="wrap">
-  <h2>{{ t.why_title }}</h2>
-  <div class="grid three">
+<section id="about" class="band">
+  <div class="inner features">
+    <h2 class="hidden">{{ t.why_title }}</h2>
     {% for feature in site.data.features %}
     {% assign f = feature[page.lang] %}
-    <article class="card"><h3>{{ f.title }}</h3><p>{{ f.text }}</p></article>
+    <article>
+      <h3>{{ f.title }}</h3>
+      {% include icon.html name=feature.icon %}
+      <p>{{ f.text }}</p>
+    </article>
     {% endfor %}
   </div>
 </section>
 
-<section id="news" class="wrap">
-  <div class="grid two">
-    <article class="card tinted">
-      <h2>{{ t.news_title }}</h2>
-      {% assign posts = site.posts | where: "lang", page.lang %}
-      {% for post in posts limit: 5 %}
-      <p><time>{{ post.date | date: "%Y-%m-%d" }}</time><br><a href="{{ post.url | relative_url }}">{{ post.title }}</a></p>
-      {% endfor %}
-    </article>
-    <article class="card tinted">
-      <h2>{{ t.events_title }}</h2>
-      {% for event in site.data.events %}
-      <p><time>{{ event.date }}</time><br>{{ event.name }} ({{ event.place }})</p>
-      {% endfor %}
-    </article>
-  </div>
-</section>
-
-<section id="join" class="wrap">
-  <h2>{{ t.join_title }}</h2>
-  <p>{{ t.join_text }}</p>
-  <p>{{ t.organizer }}: <a href="{{ site.author_url }}">{{ site.author }}</a></p>
-  <ul>
-    <li>{% if site.telegram_url != "" %}<a href="{{ site.telegram_url }}">{{ t.telegram }}</a>{% else %}{{ t.telegram }}: {{ t.soon }}{% endif %}</li>
-    <li>{% if site.contact_email != "" %}<a href="mailto:{{ site.contact_email }}">{{ t.email }}</a>{% else %}Email: {{ t.soon }}{% endif %}</li>
-  </ul>
-</section>
-
-<section id="resources" class="wrap">
-  <h2>{{ t.resources_title }}</h2>
-  <div class="grid three">
-    {% for group in site.data.resources %}
-    <div><h3>{{ group.title }}</h3>
-      <ul>{% for link in group.links %}<li><a href="{{ link.url }}">{{ link.name }}</a></li>{% endfor %}</ul>
-    </div>
+<div class="inner cards">
+  <section id="news">
+    <h2>{{ t.news_title }}</h2>
+    {% assign posts = site.posts | where: "lang", page.lang %}
+    {% for post in posts limit: 5 %}
+    <p><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%Y-%m-%d" }}</time><br><a href="{{ post.url | relative_url }}">{{ post.title }}</a></p>
     {% endfor %}
-  </div>
-</section>
+    <p><a href="{{ bsd.news_url }}">{{ t.all_news }}</a></p>
+  </section>
+  <section id="events">
+    <h2>{{ t.events_title }}</h2>
+    {% for event in site.data.events %}
+    <p><time datetime="{{ event.start }}">{{ event.start }}</time>{% if event.end %} / <time datetime="{{ event.end }}">{{ event.end }}</time>{% endif %}<br><a href="{{ event.url }}">{{ event.name }}<br>({{ event.place[page.lang] }})</a></p>
+    {% endfor %}
+    <p><a href="{{ bsd.events_url }}">{{ t.more }}</a></p>
+  </section>
+  <section id="community">
+    <h2>{{ t.join_title }}</h2>
+    <p>{{ t.join_text }}</p>
+    {% assign channels = false %}
+    {% if site.telegram_url and site.telegram_url != "" %}{% assign channels = true %}<p><a href="{{ site.telegram_url }}">{{ t.telegram }}</a></p>{% endif %}
+    {% if site.slack_url and site.slack_url != "" %}{% assign channels = true %}<p><a href="{{ site.slack_url }}">{{ t.slack }}</a></p>{% endif %}
+    {% if site.contact_email and site.contact_email != "" %}{% assign channels = true %}<p><a href="mailto:{{ site.contact_email }}">{{ t.email }}</a></p>{% endif %}
+    {% unless channels %}<p>Telegram · Slack: {{ t.soon }}</p>{% endunless %}
+  </section>
+  <section id="security">
+    <h2>{{ t.advisories_title }}</h2>
+    <p>{{ t.advisories_text }}</p>
+    <p><a href="{{ bsd.advisories_url }}">{{ t.advisories_link }}</a></p>
+    <h2>{{ t.errata_title }}</h2>
+    <p><a href="{{ bsd.errata_url }}">{{ t.errata_link }}</a></p>
+  </section>
+</div>

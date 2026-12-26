@@ -1,4 +1,20 @@
-- { name: FOSDEM 2027, place: "Brussels, Belgium", date: "2027-01-30 / 31" }
-- { name: AsiaBSDCon 2027, place: "Tokyo, Japan", date: "2027-03-18 / 21" }
-- { name: BSD-NL 2027, place: "Utrecht, The Netherlands", date: "2027-05-15" }
-- { name: BSDCan 2027, place: "Vancouver, Canada", date: "2027-07-07 / 10" }
+# Source: https://www.freebsd.org/events/ (checked 2026-12-24)
+- name: FOSDEM 2027
+  start: "2027-01-30"
+  end: "2027-01-31"
+  place: { es: "ULB, Bruselas, Bélgica", en: "ULB, Brussels, Belgium" }
+  url: "https://fosdem.org/2027"
+- name: AsiaBSDCon 2027
+  start: "2027-03-18"
+  end: "2027-03-21"
+  place: { es: "Institute of Science Tokyo, Tokio, Japón", en: "Institute of Science Tokyo, Tokyo, Japan" }
+  url: "https://2027.asiabsdcon.org/"
+- name: BSD-NL 2027
+  start: "2027-05-15"
+  place: { es: "Brouwerij Maximus, Utrecht, Países Bajos", en: "Brouwerij Maximus, Utrecht, The Netherlands" }
+  url: "https://bsdnl.nl/"
+- name: BSDCan 2027
+  start: "2027-07-07"
+  end: "2027-07-10"
+  place: { es: "University of British Columbia, Vancouver, Canadá", en: "University of British Columbia, Vancouver, Canada" }
+  url: "https://www.bsdcan.org/2027/"

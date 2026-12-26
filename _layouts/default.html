@@ -1,37 +1,105 @@
 <!DOCTYPE html>
 {% assign t = site.data.i18n[page.lang] %}
+{% assign r = site.data.resources %}
+{% assign home = t.home | relative_url %}
 <html lang="{{ page.lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ site.title }} · {{ t.tagline }}</title>
-  <meta name="description" content="{{ t.intro }} {{ t.organizer }}: {{ site.author }}.">
-  <meta name="author" content="{{ site.author }}">
+  <title>{% if page.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }} · {{ t.tagline }}{% endif %}</title>
+  <meta name="description" content="{{ t.intro }}">
+  <meta name="author" content="{{ site.title }}">
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="16x16 32x32 48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/favicon-32x32.png' | relative_url }}">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ '/apple-touch-icon.png' | relative_url }}">
+  <script>document.documentElement.classList.add("js"); try { var saved = localStorage.getItem("theme"); if (saved) document.documentElement.dataset.theme = saved; } catch (e) {}</script>
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
-  <header class="top">
-    <div class="wrap">
-      <div class="brand">
-        {% if site.logo_url != "" %}<a href="https://www.freebsd.org/"><img src="{{ site.logo_url }}" alt="FreeBSD logo" height="40"></a><sup>®</sup>{% endif %}
-        <a href="{{ t.home | relative_url }}">BSD Córdoba</a>
+  <a class="skip" href="#content">{{ t.skip }}</a>
+  <header>
+    <div class="topbar">
+      <a class="brand" href="{{ home }}">
+        <img src="{{ '/assets/img/logo-blanco.png' | relative_url }}" alt="" width="55" height="55">
+        <span>Córdoba BSD</span>
+      </a>
+      <button id="burger" type="button" aria-label="{{ t.menu }}" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+      <div id="menu">
+        <nav aria-label="{{ t.menu }}">
+          <details name="menu"><summary>{{ t.nav.about }}</summary><ul>
+            <li><a href="{{ home }}#about">{{ t.why_title }}</a></li>
+            <li><a href="{{ home }}#news">{{ t.news_title }}</a></li>
+            <li><a href="{{ home }}#events">{{ t.events_title }}</a></li>
+          </ul></details>
+          <details name="menu"><summary>{{ t.nav.download }}</summary><ul>
+            {% include links.html links=r.download %}
+          </ul></details>
+          <details name="menu"><summary>{{ t.nav.docs }}</summary><ul>
+            {% include links.html links=r.docs %}
+          </ul></details>
+          <details name="menu"><summary>{{ t.nav.community }}</summary><ul>
+            <li><a href="{{ home }}#community">{{ t.cta }}</a></li>
+            {% include links.html links=r.community %}
+          </ul></details>
+          <details name="menu"><summary>{{ t.nav.support }}</summary><ul>
+            {% include links.html links=r.support %}
+          </ul></details>
+        </nav>
+        <div class="tools">
+          <span class="lang">
+            {% if page.lang == "es" %}<b>ES</b> <a href="{{ '/en/' | relative_url }}" lang="en" title="Switch to English">EN</a>
+            {% else %}<a href="{{ '/' | relative_url }}" lang="es" title="Cambiar a español">ES</a> <b>EN</b>{% endif %}
+          </span>
+          <a class="join" href="{{ home }}#community"><span class="heart" aria-hidden="true">♥</span> {{ t.join_title }}</a>
+        </div>
       </div>
-      <nav>
-        <a href="#why">{{ t.nav.why }}</a>
-        <a href="#news">{{ t.nav.news }}</a>
-        <a href="#join">{{ t.nav.join }}</a>
-        <a href="#resources">{{ t.nav.resources }}</a>
-        <a href="#join">{{ t.nav.contact }}</a>
-        <a class="lang" href="{{ t.switch_url | relative_url }}">{{ t.switch_label }}</a>
-      </nav>
+      <button id="theme" type="button" title="{{ t.theme }}" aria-label="{{ t.theme }}">
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      </button>
     </div>
   </header>
-  <main>{{ content }}</main>
+  <main id="content">{{ content }}</main>
   <footer>
-    <div class="wrap">
+    <div class="columns">
+      <div class="footer-logo" style="text-align:center">
+        <div style="display:flex;align-items:center;justify-content:center;gap:10px;">
+          <img src="{{ '/assets/img/logo-text.png' | relative_url }}" alt="Córdoba BSD" width="120" style="height:auto;"/>
+        </div>
+        <span style="display:block;font-weight:700;font-size:1.6rem;margin-top:6px;">Córdoba <span style="color:#AB2B28;">BSD</span></span>
+        </span>
+      </div>
+      <div><h2>{{ t.project_links }}</h2><ul>{% include links.html links=r.project %}</ul></div>
+      <div><h2>{{ t.nav.docs }}</h2><ul>{% include links.html links=r.docs %}</ul></div>
+      <div><h2>{{ t.nav.community }}</h2><ul>{% include links.html links=r.community %}</ul></div>
+      <div><h2>{{ t.other_bsd }}</h2><ul>{% include links.html links=r.bsd %}</ul></div>
+    </div>
+    <div class="legal">
+      <p>{{ t.disclaimer }}</p>
+      <p>{{ t.organizer }}: {{ site.author }}{% if site.contact_email and site.contact_email != "" %} · <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>{% endif %}</p>
       <p>{{ t.made_with }} <span class="heart">♥</span> {{ t.made_by }}</p>
-      <small>{{ t.disclaimer }}</small>
     </div>
   </footer>
+<script>
+  (function () {
+    var root = document.documentElement, burger = document.getElementById("burger");
+    var menus = document.querySelectorAll("nav details");
+    function closeMenus(except) { menus.forEach(function (m) { if (m !== except) m.open = false; }); }
+    burger.addEventListener("click", function () {
+      burger.setAttribute("aria-expanded", String(document.getElementById("menu").classList.toggle("open")));
+    });
+    menus.forEach(function (m) { m.addEventListener("toggle", function () { if (m.open) closeMenus(m); }); });
+    document.addEventListener("click", function (e) {
+      if (!e.target.closest("nav details") || e.target.closest("nav a")) closeMenus();
+      if (e.target.closest("#menu a")) { document.getElementById("menu").classList.remove("open"); burger.setAttribute("aria-expanded", "false"); }
+    });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeMenus(); });
+    document.getElementById("theme").addEventListener("click", function () {
+      var dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    });
+  })();
+</script>
 </body>
 </html>

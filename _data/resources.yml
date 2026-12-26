@@ -1,14 +1,28 @@
-- title: FreeBSD
-  links:
-    - { name: freebsd.org, url: "https://www.freebsd.org/" }
-    - { name: Handbook, url: "https://docs.freebsd.org/en/books/handbook/" }
-    - { name: Forums, url: "https://forums.freebsd.org/" }
-    - { name: Wiki, url: "https://wiki.freebsd.org/" }
-- title: BSD
-  links:
-    - { name: OpenBSD, url: "https://www.openbsd.org/" }
-    - { name: NetBSD, url: "https://www.netbsd.org/" }
-    - { name: DragonFly BSD, url: "https://www.dragonflybsd.org/" }
-- title: Media
-  links:
-    - { name: BSD Now, url: "https://www.bsdnow.tv/" }
+download:
+  - { es: "Descargas", en: "Downloads", url: "https://www.freebsd.org/where/" }
+  - { es: "Versiones publicadas", en: "Release information", url: "https://www.freebsd.org/releases/" }
+  - { es: "Aplicaciones (ports)", en: "Ported applications", url: "https://ports.freebsd.org/" }
+docs:
+  - { es: "Handbook", en: "Handbook", url: "https://docs.freebsd.org/en/books/handbook/", url_es: "https://docs.freebsd.org/es/books/handbook/" }
+  - { es: "Preguntas frecuentes (FAQ)", en: "FAQ", url: "https://docs.freebsd.org/en/books/faq/" }
+  - { es: "Páginas de manual", en: "Manual pages", url: "https://man.freebsd.org/" }
+  - { es: "Portal de documentación", en: "Documentation portal", url: "https://docs.freebsd.org/" }
+community:
+  - { es: "Foros", en: "Forums", url: "https://forums.freebsd.org/" }
+  - { es: "Listas de correo", en: "Mailing lists", url: "https://lists.freebsd.org/" }
+  - { es: "Canales de IRC", en: "IRC channels", url: "https://wiki.freebsd.org/IRC/Channels" }
+  - { es: "Grupos de usuarios", en: "User groups", url: "https://www.freebsd.org/usergroups/" }
+support:
+  - { es: "Soporte oficial", en: "Official support", url: "https://www.freebsd.org/support/" }
+  - { es: "Reportar un problema", en: "Report a problem", url: "https://bugs.freebsd.org/submit/" }
+  - { es: "Soporte comercial", en: "Commercial support", url: "https://www.freebsd.org/commercial/" }
+  - { es: "Seguridad", en: "Security", url: "https://www.freebsd.org/security/" }
+project:
+  - { es: "freebsd.org", en: "freebsd.org", url: "https://www.freebsd.org/" }
+  - { es: "Wiki", en: "Wiki", url: "https://wiki.freebsd.org/" }
+  - { es: "FreeBSD Foundation", en: "FreeBSD Foundation", url: "https://freebsdfoundation.org/" }
+bsd:
+  - { es: "OpenBSD", en: "OpenBSD", url: "https://www.openbsd.org/" }
+  - { es: "NetBSD", en: "NetBSD", url: "https://www.netbsd.org/" }
+  - { es: "DragonFly BSD", en: "DragonFly BSD", url: "https://www.dragonflybsd.org/" }
+  - { es: "BSD Now", en: "BSD Now", url: "https://www.bsdnow.tv/" }

@@ -1,12 +1,18 @@
-- es: { title: ZFS nativo, text: "Sistema de archivos y gestor de volúmenes en uno, integrado en FreeBSD." }
-  en: { title: Native ZFS, text: "Filesystem and volume manager in one, integrated into FreeBSD." }
-- es: { title: Jails, text: "Aislamiento liviano para servicios, cada uno con su filesystem y su red." }
+- icon: zfs
+  es: { title: ZFS nativo, text: "Sistema de archivos y gestor de volúmenes en uno, integrado en FreeBSD. Snapshots, compresión y verificación de datos sin agregar nada." }
+  en: { title: Native ZFS, text: "Filesystem and volume manager in one, integrated into FreeBSD. Snapshots, compression and data checksums out of the box." }
+- icon: virtualization
+  es: { title: Virtualización, text: "bhyve, el hipervisor de FreeBSD, corre otros sistemas con virtio y PCI passthrough." }
+  en: { title: Virtualization, text: "bhyve, the FreeBSD hypervisor, runs other systems with virtio and PCI passthrough." }
+- icon: jails
+  es: { title: Jails, text: "Aislamiento liviano para servicios, cada uno con su sistema de archivos y su red." }
   en: { title: Jails, text: "Lightweight isolation for services, each with its own filesystem and network." }
-- es: { title: Virtualización, text: "bhyve, el hipervisor de FreeBSD, con virtio y PCI passthrough." }
-  en: { title: Virtualization, text: "bhyve, the FreeBSD hypervisor, with virtio and PCI passthrough." }
-- es: { title: Redes, text: "Rendimiento y estabilidad de red para cargas exigentes." }
-  en: { title: Networking, text: "Network performance and stability for demanding workloads." }
-- es: { title: Seguridad, text: "OpenBSD pone el foco en código auditado y valores seguros por defecto." }
-  en: { title: Security, text: "OpenBSD focuses on audited code and secure defaults." }
-- es: { title: Documentación, text: "Handbook y páginas de manual completas y cuidadas." }
-  en: { title: Documentation, text: "A thorough, well-maintained Handbook and manual pages." }
+- icon: network
+  es: { title: Redes, text: "Rendimiento y estabilidad de red para cargas exigentes, desde un router hogareño hasta un servidor." }
+  en: { title: Networking, text: "Network performance and stability for demanding workloads, from a home router to a server." }
+- icon: docs
+  es: { title: Documentación, text: "Handbook y páginas de manual completas y cuidadas, mantenidas junto con el sistema." }
+  en: { title: Documentation, text: "A thorough Handbook and manual pages, maintained along with the system." }
+- icon: community
+  es: { title: Comunidad, text: "Grupo de usuarios de FreeBSD y la familia BSD en Córdoba. Compartimos lo que sabemos y ayudamos a quien recién empieza." }
+  en: { title: Community, text: "A user group for FreeBSD and the BSD family in Córdoba. We share what we know and help newcomers get started." }

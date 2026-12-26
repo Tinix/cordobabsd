@@ -1,0 +1,13 @@
+# Current production release. Check https://www.freebsd.org/where/ when a new one is out.
+version: "15.2"
+released: "2026-12-15"
+download_url: "https://www.freebsd.org/where/"
+announce_url: "https://www.freebsd.org/releases/15.2R/announce/"
+notes_url: "https://www.freebsd.org/releases/15.2R/relnotes/"
+handbook_url:
+  es: "https://docs.freebsd.org/es/books/handbook/"
+  en: "https://docs.freebsd.org/en/books/handbook/"
+news_url: "https://www.freebsd.org/news/newsflash/"
+advisories_url: "https://www.freebsd.org/security/advisories/"
+errata_url: "https://www.freebsd.org/security/notices/"
+events_url: "https://www.freebsd.org/events/"

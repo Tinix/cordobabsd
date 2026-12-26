@@ -1,0 +1,2 @@
+{% for link in include.links %}{% assign url = link.url %}{% if page.lang == "es" and link.url_es %}{% assign url = link.url_es %}{% endif %}<li><a href="{{ url }}">{{ link[page.lang] }}</a></li>
+{% endfor %}
