@@ -8,10 +8,10 @@ docs:
   - { es: "Páginas de manual", en: "Manual pages", url: "https://man.freebsd.org/" }
   - { es: "Portal de documentación", en: "Documentation portal", url: "https://docs.freebsd.org/" }
 community:
-  - { es: "Foros", en: "Forums", url: "https://forums.freebsd.org/" }
-  - { es: "Listas de correo", en: "Mailing lists", url: "https://lists.freebsd.org/" }
-  - { es: "Canales de IRC", en: "IRC channels", url: "https://wiki.freebsd.org/IRC/Channels" }
-  - { es: "Grupos de usuarios", en: "User groups", url: "https://www.freebsd.org/usergroups/" }
+  - { es: "Foros de FreeBSD", en: "FreeBSD forums", url: "https://forums.freebsd.org/" }
+  - { es: "Listas de FreeBSD", en: "FreeBSD mailing lists", url: "https://lists.freebsd.org/" }
+  - { es: "IRC de FreeBSD", en: "FreeBSD IRC", url: "https://wiki.freebsd.org/IRC/Channels" }
+  - { es: "Grupos de FreeBSD", en: "FreeBSD user groups", url: "https://www.freebsd.org/usergroups/" }
 support:
   - { es: "Soporte oficial", en: "Official support", url: "https://www.freebsd.org/support/" }
   - { es: "Reportar un problema", en: "Report a problem", url: "https://bugs.freebsd.org/submit/" }

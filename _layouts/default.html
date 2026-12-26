@@ -39,6 +39,7 @@
           </ul></details>
           <details name="menu"><summary>{{ t.nav.community }}</summary><ul>
             <li><a href="{{ home }}#community">{{ t.cta }}</a></li>
+            {% include community.html %}
             {% include links.html links=r.community %}
           </ul></details>
           <details name="menu"><summary>{{ t.nav.support }}</summary><ul>
@@ -71,7 +72,7 @@
       </div>
       <div><h2>{{ t.project_links }}</h2><ul>{% include links.html links=r.project %}</ul></div>
       <div><h2>{{ t.nav.docs }}</h2><ul>{% include links.html links=r.docs %}</ul></div>
-      <div><h2>{{ t.nav.community }}</h2><ul>{% include links.html links=r.community %}</ul></div>
+      <div><h2>{{ t.nav.community }}</h2><ul>{% include community.html %}{% include links.html links=r.community %}</ul></div>
       <div><h2>{{ t.other_bsd }}</h2><ul>{% include links.html links=r.bsd %}</ul></div>
     </div>
     <div class="legal">
