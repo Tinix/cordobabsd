@@ -1,8 +1,10 @@
 ---
 layout: default
 ---
-<article class="inner post">
-  <h1>{{ page.title }}</h1>
-  <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%Y-%m-%d" }}</time>
-  {{ content }}
+<article class="post">
+  <h1><span class="post-date">[{{ page.date | date: "%d/%m/%Y" }}]</span> {{ page.title }}</h1>
+  <div class="post-content">
+    {{ content }}
+  </div>
+  <p class="back"><a href="{{ '/blog/' | relative_url }}">← Volver al blog</a></p>
 </article>

@@ -45,6 +45,9 @@
           <details name="menu"><summary>{{ t.nav.support }}</summary><ul>
             {% include links.html links=r.support %}
           </ul></details>
+          <details name="menu"><summary>Blog</summary><ul>
+            <li><a href="{{ '/blog/' | relative_url }}">{% if page.lang == "en" %}All posts{% else %}Todos los posts{% endif %}</a></li>
+          </ul></details>
         </nav>
         <div class="tools">
           <span class="lang">
