@@ -22,11 +22,12 @@ es:
   join_text: El grupo es abierto. No hace falta experiencia previa.
   telegram: Grupo de Telegram
   slack: Canal de Slack
+  irc: "IRC: #cordobabsd en Libera.Chat"
   email: Escribinos
   soon: próximamente
   made_with: Hecho con
   made_by: por la comunidad Córdoba BSD
-  disclaimer: FreeBSD® es marca registrada de The FreeBSD Foundation. Este es un sitio independiente de una comunidad local, sin afiliación con la Foundation ni con los proyectos BSD.
+  disclaimer: Córdoba BSD es una comunidad local e independiente. FreeBSD® es una marca registrada de The FreeBSD Foundation y se usa solo para nombrar el sistema.
   download_title: Descargar FreeBSD
   release_notes: notas
   all_news: Todas las novedades de FreeBSD
@@ -59,11 +60,12 @@ en:
   join_text: The group is open to everyone. No previous experience needed.
   telegram: Telegram group
   slack: Slack channel
+  irc: "IRC: #cordobabsd on Libera.Chat"
   email: Email us
   soon: coming soon
   made_with: Made with
   made_by: by the Córdoba BSD community
-  disclaimer: FreeBSD® is a registered trademark of The FreeBSD Foundation. This is an independent local community site, not affiliated with the Foundation or the BSD projects.
+  disclaimer: Córdoba BSD is an independent local community. FreeBSD® is a registered trademark of The FreeBSD Foundation, used here only to name the system.
   download_title: Download FreeBSD
   release_notes: notes
   all_news: All FreeBSD news

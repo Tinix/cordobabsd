@@ -54,6 +54,7 @@
     {% assign channels = false %}
     {% if site.telegram_url and site.telegram_url != "" %}{% assign channels = true %}<p><a href="{{ site.telegram_url }}">{{ t.telegram }}</a></p>{% endif %}
     {% if site.slack_url and site.slack_url != "" %}{% assign channels = true %}<p><a href="{{ site.slack_url }}">{{ t.slack }}</a></p>{% endif %}
+        {% if site.irc_url and site.irc_url != "" %}{% assign channels = true %}<p><a href="{{ site.irc_url }}">{{ t.irc }}</a></p>{% endif %}
     {% if site.contact_email and site.contact_email != "" %}{% assign channels = true %}<p><a href="mailto:{{ site.contact_email }}">{{ t.email }}</a></p>{% endif %}
     {% unless channels %}<p>Telegram · Slack: {{ t.soon }}</p>{% endunless %}
   </section>
